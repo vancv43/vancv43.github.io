@@ -1,6 +1,6 @@
 [
   {
-    "id": "C23",
+    "id": "C27",
     "year": 2026,
     "type": "Conference",
     "authors": "Chau Van Van; Nguyen Minh Tuan",
@@ -25,7 +25,7 @@
     "link": "https://doi.org/10.1007/978-3-032-23396-7_21"
   },
   {
-    "id": "C22",
+    "id": "C26",
     "year": 2026,
     "type": "Conference",
     "authors": "Chau Van Van; Nguyen Minh Tuan; Anderes Gui; Hailong Sun; Nicholaus Hendrik Jeremy; Kenny Jingga",
@@ -66,7 +66,7 @@
     "link": "https://doi.org/10.1109/atigb70203.2026.11628460"
   },
   {
-    "id": "C21",
+    "id": "C25",
     "year": 2026,
     "type": "Conference",
     "authors": "Chau Van Van; Tuan Minh Nguyen; Phayung Meesad",
@@ -95,7 +95,7 @@
     "link": "https://doi.org/10.1007/978-3-032-28048-0_5"
   },
   {
-    "id": "C20",
+    "id": "C24",
     "year": 2026,
     "type": "Conference",
     "authors": "Chau Van Van; Nguyen Minh Tuan; Anderes Gui; Hailong Sun; Nicholaus Hendrik Jeremy; Kenny Jingga",
@@ -136,7 +136,7 @@
     "link": "https://doi.org/10.1109/atigb70203.2026.11628286"
   },
   {
-    "id": "C19",
+    "id": "C23",
     "year": 2026,
     "type": "Conference",
     "authors": "Nguyen Minh Tuan; Nguyen Hong Son; Chau Van Van",
@@ -165,7 +165,7 @@
     "link": "https://doi.org/10.1109/icoin68469.2026.11480560"
   },
   {
-    "id": "C18",
+    "id": "C22",
     "year": 2026,
     "type": "Conference",
     "authors": "Chau Van Van; Nguyen Minh Tuan",
@@ -190,7 +190,48 @@
     "link": "https://doi.org/10.1007/978-3-032-23396-7_15"
   },
   {
-    "id": "C17",
+    "id": "C21",
+    "year": 2026,
+    "type": "Conference",
+    "authors": "Chau Van Van; Nguyen Minh Tuan; Anderes Gui; Hailong Sun; Nicholaus Hendrik Jeremy; Kenny Jingga",
+    "authorLinks": [
+      {
+        "name": "Chau Van Van",
+        "url": "https://ieeexplore.ieee.org/author/935688334431775"
+      },
+      {
+        "name": "Nguyen Minh Tuan",
+        "url": "https://ieeexplore.ieee.org/author/37089033460"
+      },
+      {
+        "name": "Anderes Gui",
+        "url": "https://ieeexplore.ieee.org/author/37995856600"
+      },
+      {
+        "name": "Hailong Sun",
+        "url": "https://ieeexplore.ieee.org/author/564693763012608"
+      },
+      {
+        "name": "Nicholaus Hendrik Jeremy",
+        "url": "https://ieeexplore.ieee.org/author/37089294553"
+      },
+      {
+        "name": "Kenny Jingga",
+        "url": "https://ieeexplore.ieee.org/author/37088566449"
+      }
+    ],
+    "title": "Hybrid Metaheuristic-Optimized YOLO for Edge-Based Industrial Defect Detection in Smart Factory Systems",
+    "venue": "2026 11th International Conference on Applying New Technology in Green Buildings (ATiGB), pp. 1615-1620, 2026.",
+    "index": "Scopus (IEEE Xplore)",
+    "publisher": "IEEE",
+    "doi": "10.1109/atigb70203.2026.11628373",
+    "landing": "https://ieeexplore.ieee.org/document/11628373/",
+    "pdf": "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11628373",
+    "bibtex": "@inproceedings{Van_2026, title={Hybrid Metaheuristic-Optimized YOLO for Edge-Based Industrial Defect Detection in Smart Factory Systems}, url={http://dx.doi.org/10.1109/atigb70203.2026.11628373}, DOI={10.1109/atigb70203.2026.11628373}, booktitle={2026 11th International Conference on Applying New Technology in Green Buildings (ATiGB)}, publisher={IEEE}, author={Van, Chau Van and Tuan, Nguyen Minh and Gui, Anderes and Sun, Hailong and Jeremy, Nicholaus Hendrik and Jingga, Kenny}, year={2026}, month=July, pages={1615–1620} }",
+    "link": "https://doi.org/10.1109/atigb70203.2026.11628373"
+  },
+  {
+    "id": "C20",
     "year": 2026,
     "type": "Conference",
     "authors": "Chau Van Van; Tuan Minh Nguyen; Phayung Meesad",
@@ -219,7 +260,7 @@
     "link": "https://doi.org/10.1007/978-3-032-28048-0_14"
   },
   {
-    "id": "C16",
+    "id": "C19",
     "year": 2026,
     "type": "Conference",
     "authors": "Chau Van Van; Anderes Gui; Roggers Gang; Nesti Sianipar; Riki; Idris Gautama So",
@@ -260,7 +301,7 @@
     "link": "https://doi.org/10.1109/icaiia70172.2026.11691716"
   },
   {
-    "id": "C15",
+    "id": "C18",
     "year": 2026,
     "type": "Conference",
     "authors": "Chau Van Van; Nguyen Minh Tuan; Nguyen Hong Son",
@@ -289,40 +330,44 @@
     "link": "https://orcid.org/0009-0008-0325-6809"
   },
   {
-    "id": "C14",
+    "id": "C17",
     "year": 2026,
     "type": "Conference",
-    "authors": "Chau Van Van; Nguyen Minh Tuan; Nguyen Trong Hien; Nguyen Hong Son",
+    "authors": "Nguyen Minh Tuan; Nguyen Trong Hien; Nguyen Hong Son; Phung Quang Vinh; Chau Van Van",
     "authorLinks": [
       {
-        "name": "Chau Van Van",
-        "url": "https://orcid.org/0009-0008-0325-6809"
-      },
-      {
         "name": "Nguyen Minh Tuan",
-        "url": "https://scholar.google.com/scholar?q=author%3A%22Nguyen%20Minh%20Tuan%22"
+        "url": "https://link.springer.com/search?dc.creator=Nguyen%20Minh%20Tuan"
       },
       {
         "name": "Nguyen Trong Hien",
-        "url": "https://scholar.google.com/scholar?q=author%3A%22Nguyen%20Trong%20Hien%22"
+        "url": "https://link.springer.com/search?dc.creator=Nguyen%20Trong%20Hien"
       },
       {
         "name": "Nguyen Hong Son",
-        "url": "https://scholar.google.com/scholar?q=author%3A%22Nguyen%20Hong%20Son%22"
+        "url": "https://link.springer.com/search?dc.creator=Nguyen%20Hong%20Son"
+      },
+      {
+        "name": "Phung Quang Vinh",
+        "url": "https://link.springer.com/search?dc.creator=Phung%20Quang%20Vinh"
+      },
+      {
+        "name": "Chau Van Van",
+        "url": "https://link.springer.com/search?dc.creator=Chau%20Van%20Van"
       }
     ],
-    "title": "New Data for Educational Consulting and Advanced Classification Models",
-    "venue": "RTIS 2026, 2026.",
+    "title": "New Data for Educational Consulting and Advanced Classification Models",
+    "venue": "2025 Real-Time Intelligent Systems, Lecture Notes in Networks and Systems, pp. 49-59, 2026.",
     "index": "In press",
-    "publisher": null,
-    "doi": null,
-    "landing": null,
-    "pdf": null,
-    "bibtex": "@inproceedings{Van2026New,\n  author = {Van Van Chau and Nguyen Minh Tuan and Nguyen Trong Hien and Nguyen Hong Son},\n  title = {New Data for Educational Consulting and Advanced Classification Models},\n  booktitle = {RTIS 2026},\n  year = {2026}\n}",
-    "link": "https://orcid.org/0009-0008-0325-6809"
+    "publisher": "Springer",
+    "doi": "10.1007/978-3-032-23396-7_5",
+    "landing": "https://link.springer.com/chapter/10.1007/978-3-032-23396-7_5?error=cookies_not_supported&code=d51349fc-22a9-4593-bb7c-fe707fa5f584",
+    "pdf": "https://link.springer.com/content/pdf/10.1007/978-3-032-23396-7_5.pdf",
+    "bibtex": "@inbook{Tuan_2026, title={New Data for Educational Consulting and Advanced Classification Models}, ISBN={9783032233967}, ISSN={2367-3389}, url={http://dx.doi.org/10.1007/978-3-032-23396-7_5}, DOI={10.1007/978-3-032-23396-7_5}, booktitle={2025 Real-Time Intelligent Systems}, publisher={Springer Nature Switzerland}, author={Tuan, Nguyen Minh and Hien, Nguyen Trong and Son, Nguyen Hong and Vinh, Phung Quang and Van, Chau Van}, year={2026}, month=Aug, pages={49–59} }",
+    "link": "https://doi.org/10.1007/978-3-032-23396-7_5"
   },
   {
-    "id": "C13",
+    "id": "C16",
     "year": 2026,
     "type": "Conference",
     "authors": "Chau Van Van; Nguyen Minh Tuan; Phayung Meesad; Anderes Gui; Erwin Halim; Hailong Sun",
@@ -363,7 +408,69 @@
     "link": "https://doi.org/10.1109/icosaas68663.2026.11649360"
   },
   {
-    "id": "C12",
+    "id": "C15",
+    "year": 2026,
+    "type": "Conference",
+    "authors": "Antonius Felix; Arta Moro Sundjaja; Ventianus Sarwoyo; Julius Sutrisno; Chau Van Van",
+    "authorLinks": [
+      {
+        "name": "Antonius Felix",
+        "url": "https://ieeexplore.ieee.org/author/616365219410977"
+      },
+      {
+        "name": "Arta Moro Sundjaja",
+        "url": "https://ieeexplore.ieee.org/author/37085707515"
+      },
+      {
+        "name": "Ventianus Sarwoyo",
+        "url": "https://ieeexplore.ieee.org/author/157043534455138"
+      },
+      {
+        "name": "Julius Sutrisno",
+        "url": "https://ieeexplore.ieee.org/author/651404107912063"
+      },
+      {
+        "name": "Chau Van Van",
+        "url": "https://ieeexplore.ieee.org/author/500452946225099"
+      }
+    ],
+    "title": "Recent Cross City Transfer for Hourly Bike Sharing Rentals in IoT Data Analytics",
+    "venue": "2026 10th International Conference on I-SMAC (IoT in Social, Mobile, Analytics and Cloud) (I-SMAC), pp. 194-201, 2026.",
+    "index": "Scopus (IEEE Xplore)",
+    "publisher": "IEEE",
+    "doi": "10.1109/i-smac70384.2026.11747412",
+    "landing": "https://ieeexplore.ieee.org/document/11747412/",
+    "pdf": "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11747412",
+    "bibtex": "@inproceedings{Felix_2026, title={Recent Cross City Transfer for Hourly Bike Sharing Rentals in IoT Data Analytics}, url={http://dx.doi.org/10.1109/i-smac70384.2026.11747412}, DOI={10.1109/i-smac70384.2026.11747412}, booktitle={2026 10th International Conference on I-SMAC (IoT in Social, Mobile, Analytics and Cloud) (I-SMAC)}, publisher={IEEE}, author={Felix, Antonius and Sundjaja, Arta Moro and Sarwoyo, Ventianus and Sutrisno, Julius and Van Chau, Van}, year={2026}, month=Sept, pages={194–201} }",
+    "link": "https://doi.org/10.1109/i-smac70384.2026.11747412"
+  },
+  {
+    "id": "C14",
+    "year": 2026,
+    "type": "Conference",
+    "authors": "Chau Van Van; Nguyen Minh Tuan",
+    "authorLinks": [
+      {
+        "name": "Chau Van Van",
+        "url": "https://link.springer.com/search?dc.creator=Chau%20Van%20Van"
+      },
+      {
+        "name": "Nguyen Minh Tuan",
+        "url": "https://link.springer.com/search?dc.creator=Nguyen%20Minh%20Tuan"
+      }
+    ],
+    "title": "Reconstructing Multicolor and Incomplete Random Pictures",
+    "venue": "Advances in Real-Time and Autonomous Systems, Lecture Notes in Networks and Systems, pp. 356-366, 2026.",
+    "index": "Scopus (Springer)",
+    "publisher": "Springer",
+    "doi": "10.1007/978-3-032-26319-3_28",
+    "landing": "https://link.springer.com/chapter/10.1007/978-3-032-26319-3_28?error=cookies_not_supported&code=01ff2733-a31d-4e66-900f-f25fa5a6bf85",
+    "pdf": "https://link.springer.com/content/pdf/10.1007/978-3-032-26319-3_28.pdf",
+    "bibtex": "@inbook{Van_2026, title={Reconstructing Multicolor and Incomplete Random Pictures}, ISBN={9783032263193}, ISSN={2367-3389}, url={http://dx.doi.org/10.1007/978-3-032-26319-3_28}, DOI={10.1007/978-3-032-26319-3_28}, booktitle={Advances in Real-Time and Autonomous Systems}, publisher={Springer Nature Switzerland}, author={Van, Chau Van and Tuan, Nguyen Minh}, year={2026}, pages={356–366} }",
+    "link": "https://doi.org/10.1007/978-3-032-26319-3_28"
+  },
+  {
+    "id": "C13",
     "year": 2026,
     "type": "Conference",
     "authors": "Erwin Halim; Chau Van Van; Shara Toibayeva; Jefferson Cristoval; Laura Dorothy Thomason; Ai Ping Teoh",
@@ -404,7 +511,7 @@
     "link": "https://doi.org/10.1109/isiber68248.2026.11469785"
   },
   {
-    "id": "C11",
+    "id": "C12",
     "year": 2026,
     "type": "Conference",
     "authors": "Chau Van Van; Nguyen Minh Tuan; Nguyen Hong Son",
@@ -433,7 +540,7 @@
     "link": "https://orcid.org/0009-0008-0325-6809"
   },
   {
-    "id": "C10",
+    "id": "C11",
     "year": 2026,
     "type": "Conference",
     "authors": "Ricky Kosasih; Anderes Gui; Evaristus Didik Madyatmadja; Yuvaraj Ganesan; Chau Van Van; I Gusti Made Karmawan",
@@ -474,6 +581,31 @@
     "link": "https://doi.org/10.1109/tensymp68909.2026.11704032"
   },
   {
+    "id": "C10",
+    "year": 2026,
+    "type": "Conference",
+    "authors": "Chau Van Van; Nguyen Minh Tuan",
+    "authorLinks": [
+      {
+        "name": "Chau Van Van",
+        "url": "https://link.springer.com/search?dc.creator=Chau%20Van%20Van"
+      },
+      {
+        "name": "Nguyen Minh Tuan",
+        "url": "https://link.springer.com/search?dc.creator=Nguyen%20Minh%20Tuan"
+      }
+    ],
+    "title": "ViT-RBTF: Integrating Vision Transformers with Randomized Binary Tree Forest for Real-Time Image Search",
+    "venue": "Advances in Real-Time and Autonomous Systems, Lecture Notes in Networks and Systems, pp. 367-376, 2026.",
+    "index": "Scopus (Springer)",
+    "publisher": "Springer",
+    "doi": "10.1007/978-3-032-26319-3_29",
+    "landing": "https://link.springer.com/chapter/10.1007/978-3-032-26319-3_29?error=cookies_not_supported&code=ece691af-a2cf-461b-af6b-d84779b279a0",
+    "pdf": "https://link.springer.com/content/pdf/10.1007/978-3-032-26319-3_29.pdf",
+    "bibtex": "@inbook{Van_2026, title={ViT-RBTF: Integrating Vision Transformers with Randomized Binary Tree Forest for Real-Time Image Search}, ISBN={9783032263193}, ISSN={2367-3389}, url={http://dx.doi.org/10.1007/978-3-032-26319-3_29}, DOI={10.1007/978-3-032-26319-3_29}, booktitle={Advances in Real-Time and Autonomous Systems}, publisher={Springer Nature Switzerland}, author={Van, Chau Van and Tuan, Nguyen Minh}, year={2026}, pages={367–376} }",
+    "link": "https://doi.org/10.1007/978-3-032-26319-3_29"
+  },
+  {
     "id": "C09",
     "year": 2026,
     "type": "Conference",
@@ -499,7 +631,7 @@
     "link": "https://doi.org/10.1007/978-3-032-23396-7_18"
   },
   {
-    "id": "J04",
+    "id": "J07",
     "year": 2026,
     "type": "Journal",
     "authors": "Chau Van Van; Phayung Meesad; Minh Tuan Nguyen",
@@ -530,7 +662,7 @@
     "rankNote": "SCImago SJR 2025 = 1.035; Q1"
   },
   {
-    "id": "J03",
+    "id": "J06",
     "year": 2026,
     "type": "Journal",
     "authors": "Chau Van Van; Hao Anh Nguyen; Tuan Minh Nguyen; Chinda Thorn; Phayung Meesad",
@@ -569,7 +701,7 @@
     "rankNote": "SCImago SJR 2025 = 0.445; Q2"
   },
   {
-    "id": "J02",
+    "id": "J05",
     "year": 2026,
     "type": "Journal",
     "authors": "Nguyen Minh Tuan; Chau Van Van; Nguyen Hong Son; Huynh Trong Thua; Le Ha Thanh",
@@ -608,7 +740,7 @@
     "link": "https://doi.org/10.37394/23203.2026.21.10"
   },
   {
-    "id": "J01",
+    "id": "J04",
     "year": 2026,
     "type": "Journal",
     "authors": "Nguyen Minh Tuan; Tran Trung Duy; Phayung Meesad; Nguyen Hong Son; Nguyen Trong Hien; Huynh Trong Thua; Vo Van Tinh; Chau Van Van; Nguyen Le Nha Trang",
@@ -857,6 +989,91 @@
     "link": "https://doi.org/10.1145/3785520.3785530"
   },
   {
+    "id": "J03",
+    "year": 2025,
+    "type": "Journal",
+    "authors": "Bao Vu Ngoc; Minh Tran Hung; Huong Phan Thi Thu; Khoa Nguyen Trong; Huong Nguyen Mai; Kim Do Tuan; An Nguyen Le Thanh; Lien Tran Thi Huong; An Tran Khanh; Giang Le Thu; Chau Pham Van; Krista Granger; Karin Hatzold; Yasmin Dunkley; Cheryl Case Johnson; Niklas Luhmann; Kimberly Green",
+    "authorLinks": [
+      {
+        "name": "Bao Vu Ngoc",
+        "url": "https://scholar.google.com/scholar?q=author%3A%22Bao%20Vu%20Ngoc%22"
+      },
+      {
+        "name": "Minh Tran Hung",
+        "url": "https://scholar.google.com/scholar?q=author%3A%22Minh%20Tran%20Hung%22"
+      },
+      {
+        "name": "Huong Phan Thi Thu",
+        "url": "https://scholar.google.com/scholar?q=author%3A%22Huong%20Phan%20Thi%20Thu%22"
+      },
+      {
+        "name": "Khoa Nguyen Trong",
+        "url": "https://scholar.google.com/scholar?q=author%3A%22Khoa%20Nguyen%20Trong%22"
+      },
+      {
+        "name": "Huong Nguyen Mai",
+        "url": "https://scholar.google.com/scholar?q=author%3A%22Huong%20Nguyen%20Mai%22"
+      },
+      {
+        "name": "Kim Do Tuan",
+        "url": "https://scholar.google.com/scholar?q=author%3A%22Kim%20Do%20Tuan%22"
+      },
+      {
+        "name": "An Nguyen Le Thanh",
+        "url": "https://scholar.google.com/scholar?q=author%3A%22An%20Nguyen%20Le%20Thanh%22"
+      },
+      {
+        "name": "Lien Tran Thi Huong",
+        "url": "https://scholar.google.com/scholar?q=author%3A%22Lien%20Tran%20Thi%20Huong%22"
+      },
+      {
+        "name": "An Tran Khanh",
+        "url": "https://scholar.google.com/scholar?q=author%3A%22An%20Tran%20Khanh%22"
+      },
+      {
+        "name": "Giang Le Thu",
+        "url": "https://scholar.google.com/scholar?q=author%3A%22Giang%20Le%20Thu%22"
+      },
+      {
+        "name": "Chau Pham Van",
+        "url": "https://scholar.google.com/scholar?q=author%3A%22Chau%20Pham%20Van%22"
+      },
+      {
+        "name": "Krista Granger",
+        "url": "https://scholar.google.com/scholar?q=author%3A%22Krista%20Granger%22"
+      },
+      {
+        "name": "Karin Hatzold",
+        "url": "https://scholar.google.com/scholar?q=author%3A%22Karin%20Hatzold%22"
+      },
+      {
+        "name": "Yasmin Dunkley",
+        "url": "https://scholar.google.com/scholar?q=author%3A%22Yasmin%20Dunkley%22"
+      },
+      {
+        "name": "Cheryl Case Johnson",
+        "url": "https://scholar.google.com/scholar?q=author%3A%22Cheryl%20Case%20Johnson%22"
+      },
+      {
+        "name": "Niklas Luhmann",
+        "url": "https://scholar.google.com/scholar?q=author%3A%22Niklas%20Luhmann%22"
+      },
+      {
+        "name": "Kimberly Green",
+        "url": "https://scholar.google.com/scholar?q=author%3A%22Kimberly%20Green%22"
+      }
+    ],
+    "title": "Evaluating effectiveness and comparative costs of hepatitis C virus self-testing service delivery models in Vietnam: A cross-sectional study",
+    "venue": "PLOS Global Public Health, vol. 5, no. 11, p. e0005365, 2025.",
+    "index": null,
+    "publisher": "PLOS",
+    "doi": "10.1371/journal.pgph.0005365",
+    "landing": "https://journals.plos.org/globalpublichealth/article?id=10.1371/journal.pgph.0005365",
+    "pdf": "https://journals.plos.org/globalpublichealth/article?id=10.1371/journal.pgph.0005365",
+    "bibtex": "@article{Ngoc_2025, title={Evaluating effectiveness and comparative costs of hepatitis C virus self-testing service delivery models in Vietnam: A cross-sectional study}, volume={5}, ISSN={2767-3375}, url={http://dx.doi.org/10.1371/journal.pgph.0005365}, DOI={10.1371/journal.pgph.0005365}, number={11}, journal={PLOS Global Public Health}, publisher={Public Library of Science (PLoS)}, author={Ngoc, Bao Vu and Hung, Minh Tran and Thu, Huong Phan Thi and Trong, Khoa Nguyen and Mai, Huong Nguyen and Do Tuan, Kim and Le Thanh, An Nguyen and Huong, Lien Tran Thi and Khanh, An Tran and Le Thu, Giang and Van, Chau Pham and Granger, Krista and Hatzold, Karin and Dunkley, Yasmin and Johnson, Cheryl Case and Luhmann, Niklas and Green, Kimberly}, editor={Fontaine, Guillaume}, year={2025}, month=Nov, pages={e0005365} }",
+    "link": "https://doi.org/10.1371/journal.pgph.0005365"
+  },
+  {
     "id": "C02",
     "year": 2024,
     "type": "Conference",
@@ -907,5 +1124,107 @@
     "link": "https://doi.org/10.1007/978-981-19-8069-5_38",
     "rank": "Q4",
     "rankNote": "Communications in Computer and Information Science (CCIS) book series, SCImago SJR 2022 Q4"
+  },
+  {
+    "id": "J02",
+    "year": 2020,
+    "type": "Journal",
+    "authors": "Chau Van Van",
+    "authorLinks": [
+      {
+        "name": "Chau Van Van",
+        "url": "https://orcid.org/0009-0008-0325-6809"
+      }
+    ],
+    "title": "Outcomes of heart valve surgery during pregnancy: A single institute experiences",
+    "venue": "MEDICAL SCIENCE, 2020.",
+    "index": null,
+    "publisher": null,
+    "doi": null,
+    "landing": null,
+    "pdf": null,
+    "bibtex": "@article{Chau2020Outcomes,\n  author = {Chau Van Van},\n  title = {Outcomes of heart valve surgery during pregnancy: A single institute experiences},\n  journal = {MEDICAL SCIENCE},\n  year = {2020}\n}",
+    "link": "https://orcid.org/0009-0008-0325-6809"
+  },
+  {
+    "id": "J01",
+    "year": 2020,
+    "type": "Journal",
+    "authors": "Arash Mostaghimi; M.-J. Antonini; Deborah Plana; Philip D. Anderson; Brandon Beller; Edward W. Boyer; Amber Fannin; Jacob Freake; Richard Oakley; Michael S. Sinha; Leanne Smith; Christopher Van; Helen Yang; Peter K. Sorger; Nicole R. LeBoeuf; Sherry H. Yu",
+    "authorLinks": [
+      {
+        "name": "Arash Mostaghimi",
+        "url": "https://scholar.google.com/scholar?q=author%3A%22Arash%20Mostaghimi%22"
+      },
+      {
+        "name": "M.-J. Antonini",
+        "url": "https://scholar.google.com/scholar?q=author%3A%22M.-J.%20Antonini%22"
+      },
+      {
+        "name": "Deborah Plana",
+        "url": "https://scholar.google.com/scholar?q=author%3A%22Deborah%20Plana%22"
+      },
+      {
+        "name": "Philip D. Anderson",
+        "url": "https://scholar.google.com/scholar?q=author%3A%22Philip%20D.%20Anderson%22"
+      },
+      {
+        "name": "Brandon Beller",
+        "url": "https://scholar.google.com/scholar?q=author%3A%22Brandon%20Beller%22"
+      },
+      {
+        "name": "Edward W. Boyer",
+        "url": "https://scholar.google.com/scholar?q=author%3A%22Edward%20W.%20Boyer%22"
+      },
+      {
+        "name": "Amber Fannin",
+        "url": "https://scholar.google.com/scholar?q=author%3A%22Amber%20Fannin%22"
+      },
+      {
+        "name": "Jacob Freake",
+        "url": "https://scholar.google.com/scholar?q=author%3A%22Jacob%20Freake%22"
+      },
+      {
+        "name": "Richard Oakley",
+        "url": "https://scholar.google.com/scholar?q=author%3A%22Richard%20Oakley%22"
+      },
+      {
+        "name": "Michael S. Sinha",
+        "url": "https://scholar.google.com/scholar?q=author%3A%22Michael%20S.%20Sinha%22"
+      },
+      {
+        "name": "Leanne Smith",
+        "url": "https://scholar.google.com/scholar?q=author%3A%22Leanne%20Smith%22"
+      },
+      {
+        "name": "Christopher Van",
+        "url": "https://scholar.google.com/scholar?q=author%3A%22Christopher%20Van%22"
+      },
+      {
+        "name": "Helen Yang",
+        "url": "https://scholar.google.com/scholar?q=author%3A%22Helen%20Yang%22"
+      },
+      {
+        "name": "Peter K. Sorger",
+        "url": "https://scholar.google.com/scholar?q=author%3A%22Peter%20K.%20Sorger%22"
+      },
+      {
+        "name": "Nicole R. LeBoeuf",
+        "url": "https://scholar.google.com/scholar?q=author%3A%22Nicole%20R.%20LeBoeuf%22"
+      },
+      {
+        "name": "Sherry H. Yu",
+        "url": "https://scholar.google.com/scholar?q=author%3A%22Sherry%20H.%20Yu%22"
+      }
+    ],
+    "title": "Rapid prototyping and clinical testing of a reusable face shield for health care workers responding to the COVID-19 pandemic",
+    "venue": "medRxiv, 2020.",
+    "index": null,
+    "publisher": "openRxiv",
+    "doi": "10.1101/2020.04.11.20061960",
+    "landing": "http://medrxiv.org/lookup/doi/10.1101/2020.04.11.20061960",
+    "pdf": "http://medrxiv.org/lookup/doi/10.1101/2020.04.11.20061960",
+    "bibtex": "@article{Mostaghimi_2020, title={Rapid prototyping and clinical testing of a reusable face shield for health care workers responding to the COVID-19 pandemic}, url={http://dx.doi.org/10.1101/2020.04.11.20061960}, DOI={10.1101/2020.04.11.20061960}, publisher={openRxiv}, author={Mostaghimi, Arash and Antonini, M.-J. and Plana, Deborah and Anderson, Philip D. and Beller, Brandon and Boyer, Edward W. and Fannin, Amber and Freake, Jacob and Oakley, Richard and Sinha, Michael S. and Smith, Leanne and Van, Christopher and Yang, Helen and Sorger, Peter K. and LeBoeuf, Nicole R. and Yu, Sherry H.}, year={2020}, month=Apr }",
+    "link": "https://doi.org/10.1101/2020.04.11.20061960"
   }
 ]
