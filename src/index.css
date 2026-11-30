@@ -754,3 +754,30 @@ select {
   border-radius: 9px;
   background: #ef8e34;
 }
+
+/* ---- Target Journal 2027 tab ---- */
+.tj-head { display: flex; gap: 28px; align-items: flex-start; margin-bottom: 18px; flex-wrap: wrap; }
+.tj-poster { flex: 0 0 420px; max-width: 100%; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 14px rgba(0,0,0,.15); }
+.tj-poster img { width: 100%; display: block; }
+.tj-intro { flex: 1 1 320px; font-size: 18px; line-height: 1.55; }
+.tj-intro p { margin: 0 0 12px; }
+.tj-dl { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }
+.tj-dl .pub-btn { text-decoration: none; }
+.tj-legend, .tj-notes { font-size: 15px; color: #4b5563; padding-left: 20px; margin: 6px 0; }
+.tj-group { margin-top: 30px; }
+.tj-title { font-size: 24px; color: #1f3864; margin: 0 0 4px; }
+.tj-use { font-style: italic; color: #4b5563; margin: 0 0 10px; font-size: 16px; }
+.tj-scroll { overflow-x: auto; }
+.tj-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.tj-table th { background: #1f3864; color: #fff; padding: 8px 6px; font-weight: 600; border: 1px solid #1f3864; white-space: nowrap; }
+.tj-table td { border: 1px solid #c7ced8; padding: 6px 7px; vertical-align: middle; }
+.tj-table tbody tr:not(.tj-pub):hover { background: #f5f8fc; }
+.tj-pub td { font-weight: 700; color: #1f3864; padding: 4px 8px; }
+.tj-table a { color: #0b4fa8; font-weight: 600; text-decoration: none; }
+.tj-table a:hover { text-decoration: underline; }
+.tj-c { text-align: center; } .tj-b { font-weight: 700; } .tj-nw { white-space: nowrap; }
+.tj-field { color: #4b5563; font-size: 14px; }
+.tj-q { display: inline-block; padding: 1px 7px; border-radius: 5px; font-weight: 700; white-space: nowrap; }
+.tj-q1 { background: #c6efce; color: #0b5b1e; } .tj-q2 { background: #ffeb9c; color: #7a5600; } .tj-qx { background: #e7e6e6; color: #555; font-weight: 600; }
+.tj-stars { color: #e0a100; letter-spacing: -1px; } .tj-stars-off { color: #dadde2; }
+@media (max-width: 760px) { .tj-poster { flex-basis: 100%; } .tj-table { font-size: 13px; } }

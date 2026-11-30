@@ -1,0 +1,802 @@
+{
+ "legend": [
+  "Fit (★) rates topical fit with our research lines; it is not the JCR quartile.",
+  "JCR quartiles of IEEE titles come from the IEEE list of January 2026, not Scopus quartiles. * = verify the latest JCR or hybrid status before submission.",
+  "IEEE hybrid does not imply SCIE. – = not available in the source list."
+ ],
+ "groups": [
+  {
+   "title": "1. Metaheuristics, Evolutionary and Computational Intelligence",
+   "use": "IHHO, C-HHO, BHHO, HHO-PSO, HHO-GA, feature selection, multi-objective optimization (top priority)",
+   "notes": [
+    "TEC: strong fit for improved HHO, GA, PSO, GWO and other evolutionary algorithms.",
+    "TETCI: fits nature-inspired optimization and hybrid computational intelligence.",
+    "TAI: broad AI scope; IEEE explicitly lists evolutionary computation and swarm intelligence.",
+    "Information Sciences also fits Group 4 (data science, ML, XAI)."
+   ],
+   "rows": [
+    {
+     "name": "Applied Soft Computing",
+     "url": "https://www.sciencedirect.com/journal/applied-soft-computing",
+     "abbr": "ASOC",
+     "publisher": "Elsevier",
+     "field": "HHO, Metaheuristic, Swarm Intelligence, Evolutionary Computing",
+     "issn": "1568-4946",
+     "wos": "SCIE",
+     "scopus": "Yes",
+     "jcr": "Q1 (SJR Q1)",
+     "hybrid": "Yes",
+     "fit": 5
+    },
+    {
+     "name": "Expert Systems with Applications",
+     "url": "https://www.sciencedirect.com/journal/expert-systems-with-applications",
+     "abbr": "ESWA",
+     "publisher": "Elsevier",
+     "field": "AI, HHO, ML, DL, XAI, Intelligent Systems",
+     "issn": "0957-4174",
+     "wos": "SCIE",
+     "scopus": "Yes",
+     "jcr": "Q1 (SJR Q1)",
+     "hybrid": "Yes",
+     "fit": 5
+    },
+    {
+     "name": "Engineering Applications of Artificial Intelligence",
+     "url": "https://www.sciencedirect.com/journal/engineering-applications-of-artificial-intelligence",
+     "abbr": "EAAI",
+     "publisher": "Elsevier",
+     "field": "HHO, Hybrid AI, Optimization, Intelligent Engineering",
+     "issn": "0952-1976",
+     "wos": "SCIE",
+     "scopus": "Yes",
+     "jcr": "Q1 (SJR Q1)",
+     "hybrid": "Yes",
+     "fit": 5
+    },
+    {
+     "name": "Information Sciences",
+     "url": "https://www.sciencedirect.com/journal/information-sciences",
+     "abbr": "INS",
+     "publisher": "Elsevier",
+     "field": "Metaheuristic, Optimization, ML, Information Processing, XAI",
+     "issn": "0020-0255",
+     "wos": "SCIE",
+     "scopus": "Yes",
+     "jcr": "Q1",
+     "hybrid": "Yes",
+     "fit": 5
+    },
+    {
+     "name": "Knowledge-Based Systems",
+     "url": "https://www.sciencedirect.com/journal/knowledge-based-systems",
+     "abbr": "KBS",
+     "publisher": "Elsevier",
+     "field": "AI, Knowledge Discovery, ML, XAI, Optimization",
+     "issn": "0950-7051",
+     "wos": "SCIE",
+     "scopus": "Yes",
+     "jcr": "Q1",
+     "hybrid": "Yes",
+     "fit": 5
+    },
+    {
+     "name": "Applied Intelligence",
+     "url": "https://link.springer.com/journal/10489",
+     "abbr": "APIN",
+     "publisher": "Springer",
+     "field": "Intelligent Systems, Metaheuristic, ML, DL",
+     "issn": "0924-669X",
+     "wos": "SCIE",
+     "scopus": "Yes",
+     "jcr": "Q1/Q2*",
+     "hybrid": "Yes",
+     "fit": 5
+    },
+    {
+     "name": "IEEE Transactions on Evolutionary Computation",
+     "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IEEE+Transactions+on+Evolutionary+Computation",
+     "abbr": "TEC",
+     "publisher": "IEEE",
+     "field": "Evolutionary Algorithms, Metaheuristic, Optimization",
+     "issn": "1089-778X",
+     "wos": "SCIE",
+     "scopus": "–",
+     "jcr": "Q1",
+     "hybrid": "Yes",
+     "fit": 5
+    },
+    {
+     "name": "IEEE Transactions on Emerging Topics in Computational Intelligence",
+     "url": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=7445272",
+     "abbr": "TETCI",
+     "publisher": "IEEE",
+     "field": "Nature-inspired Algorithms, HHO, Swarm Intelligence, Hybrid Optimization",
+     "issn": "2471-285X",
+     "wos": "SCIE",
+     "scopus": "To verify",
+     "jcr": "Q1",
+     "hybrid": "Yes",
+     "fit": 5
+    },
+    {
+     "name": "IEEE Transactions on Cybernetics",
+     "url": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6221036",
+     "abbr": "TCYB",
+     "publisher": "IEEE",
+     "field": "Computational Intelligence, AI, ML, Optimization",
+     "issn": "2168-2267",
+     "wos": "SCIE",
+     "scopus": "Yes",
+     "jcr": "Q1",
+     "hybrid": "Yes",
+     "fit": 5
+    },
+    {
+     "name": "IEEE Transactions on Fuzzy Systems",
+     "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IEEE+Transactions+on+Fuzzy+Systems",
+     "abbr": "TFS",
+     "publisher": "IEEE",
+     "field": "Fuzzy Systems, Computational Intelligence, Optimization",
+     "issn": "1063-6706",
+     "wos": "SCIE",
+     "scopus": "–",
+     "jcr": "Q1",
+     "hybrid": "Yes",
+     "fit": 5
+    },
+    {
+     "name": "IEEE Transactions on Artificial Intelligence",
+     "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IEEE+Transactions+on+Artificial+Intelligence",
+     "abbr": "TAI",
+     "publisher": "IEEE",
+     "field": "AI, ML, DL, Evolutionary Computation, Swarm Intelligence",
+     "issn": "2691-4858",
+     "wos": "SCIE not confirmed",
+     "scopus": "–",
+     "jcr": "None",
+     "hybrid": "Yes",
+     "fit": 5
+    },
+    {
+     "name": "IEEE Transactions on Systems, Man, and Cybernetics: Systems",
+     "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IEEE+Transactions+on+Systems+Man+and+Cybernetics+Systems",
+     "abbr": "TSMC",
+     "publisher": "IEEE",
+     "field": "Intelligent Systems, Decision Science, Optimization",
+     "issn": "–",
+     "wos": "To verify",
+     "scopus": "–",
+     "jcr": "To verify",
+     "hybrid": "–",
+     "fit": 5
+    },
+    {
+     "name": "IEEE Transactions on Cognitive and Developmental Systems",
+     "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IEEE+Transactions+on+Cognitive+and+Developmental+Systems",
+     "abbr": "TCDS",
+     "publisher": "IEEE",
+     "field": "Cognitive AI, Learning Systems, Intelligent Agents",
+     "issn": "2379-8920",
+     "wos": "SCIE",
+     "scopus": "–",
+     "jcr": "Q2",
+     "hybrid": "Yes",
+     "fit": 4
+    }
+   ]
+  },
+  {
+   "title": "2. Deep Learning and Neural Networks",
+   "use": "HHO combined with neural networks, CNN, ViT, DL",
+   "notes": [
+    "TNNLS: fits HHO combined with neural networks, CNN, ViT and DL."
+   ],
+   "rows": [
+    {
+     "name": "Neurocomputing",
+     "url": "https://www.sciencedirect.com/journal/neurocomputing",
+     "abbr": "NEUCOM",
+     "publisher": "Elsevier",
+     "field": "Deep Learning, CNN, ViT, Neural Networks",
+     "issn": "0925-2312",
+     "wos": "SCIE",
+     "scopus": "Yes",
+     "jcr": "Q1",
+     "hybrid": "Yes",
+     "fit": 5
+    },
+    {
+     "name": "IEEE Transactions on Neural Networks and Learning Systems",
+     "url": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=5962385",
+     "abbr": "TNNLS",
+     "publisher": "IEEE",
+     "field": "Neural Networks, Deep Learning, ML, Optimization",
+     "issn": "2162-237X",
+     "wos": "SCIE",
+     "scopus": "Yes",
+     "jcr": "Q1",
+     "hybrid": "Yes",
+     "fit": 5
+    },
+    {
+     "name": "IEEE Transactions on Affective Computing",
+     "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IEEE+Transactions+on+Affective+Computing",
+     "abbr": "TAFFC",
+     "publisher": "IEEE",
+     "field": "AI, Deep Learning, Emotion Recognition, Computer Vision",
+     "issn": "1949-3045",
+     "wos": "SCIE",
+     "scopus": "–",
+     "jcr": "Q1",
+     "hybrid": "Yes",
+     "fit": 4
+    }
+   ]
+  },
+  {
+   "title": "3. Computer Vision, Image Processing and Medical AI",
+   "use": "KOA, CNN, ViT, XAI, medical imaging",
+   "notes": [
+    "J-BHI is an IEEE Journal rather than an IEEE Transactions, kept for its strong medical-AI fit."
+   ],
+   "rows": [
+    {
+     "name": "Pattern Recognition",
+     "url": "https://www.sciencedirect.com/journal/pattern-recognition",
+     "abbr": "PR",
+     "publisher": "Elsevier",
+     "field": "Computer Vision, Image Classification, Medical Imaging, DL",
+     "issn": "0031-3203",
+     "wos": "SCIE",
+     "scopus": "Yes",
+     "jcr": "Q1",
+     "hybrid": "Yes",
+     "fit": 5
+    },
+    {
+     "name": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+     "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IEEE+Transactions+on+Pattern+Analysis+and+Machine+Intelligence",
+     "abbr": "TPAMI",
+     "publisher": "IEEE",
+     "field": "Computer Vision, ML, DL, Pattern Recognition",
+     "issn": "0162-8828",
+     "wos": "SCIE",
+     "scopus": "–",
+     "jcr": "Q1",
+     "hybrid": "Yes",
+     "fit": 5
+    },
+    {
+     "name": "IEEE Transactions on Image Processing",
+     "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IEEE+Transactions+on+Image+Processing",
+     "abbr": "TIP",
+     "publisher": "IEEE",
+     "field": "Image Processing, CNN, Vision Transformers",
+     "issn": "1057-7149",
+     "wos": "SCIE",
+     "scopus": "–",
+     "jcr": "Q1",
+     "hybrid": "Yes",
+     "fit": 5
+    },
+    {
+     "name": "IEEE Transactions on Medical Imaging",
+     "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IEEE+Transactions+on+Medical+Imaging",
+     "abbr": "TMI",
+     "publisher": "IEEE",
+     "field": "Medical Imaging, Medical AI, DL, Classification",
+     "issn": "0278-0062",
+     "wos": "SCIE",
+     "scopus": "–",
+     "jcr": "Q1",
+     "hybrid": "Yes",
+     "fit": 5
+    },
+    {
+     "name": "IEEE Journal of Biomedical and Health Informatics",
+     "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IEEE+Journal+of+Biomedical+and+Health+Informatics",
+     "abbr": "J-BHI",
+     "publisher": "IEEE",
+     "field": "Health Informatics, Medical AI, XAI",
+     "issn": "2168-2194",
+     "wos": "SCIE",
+     "scopus": "–",
+     "jcr": "Q1",
+     "hybrid": "Yes",
+     "fit": 5
+    },
+    {
+     "name": "IEEE Transactions on Circuits and Systems for Video Technology",
+     "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IEEE+Transactions+on+Circuits+and+Systems+for+Video+Technology",
+     "abbr": "TCSVT",
+     "publisher": "IEEE",
+     "field": "Computer Vision, Video AI, DL",
+     "issn": "1051-8215",
+     "wos": "SCIE",
+     "scopus": "–",
+     "jcr": "Q1",
+     "hybrid": "Yes",
+     "fit": 5
+    },
+    {
+     "name": "IEEE Transactions on Multimedia",
+     "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IEEE+Transactions+on+Multimedia",
+     "abbr": "TMM",
+     "publisher": "IEEE",
+     "field": "Multimedia AI, Image, Video, DL",
+     "issn": "1520-9210",
+     "wos": "SCIE",
+     "scopus": "–",
+     "jcr": "Q1",
+     "hybrid": "Yes",
+     "fit": 5
+    },
+    {
+     "name": "IEEE Transactions on Computational Imaging",
+     "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IEEE+Transactions+on+Computational+Imaging",
+     "abbr": "TCI",
+     "publisher": "IEEE",
+     "field": "Computational Imaging, Image Reconstruction, AI",
+     "issn": "2573-0436",
+     "wos": "SCIE",
+     "scopus": "–",
+     "jcr": "Q1",
+     "hybrid": "Yes",
+     "fit": 4
+    },
+    {
+     "name": "IEEE Transactions on Computational Biology and Bioinformatics",
+     "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IEEE+Transactions+on+Computational+Biology+and+Bioinformatics",
+     "abbr": "TCBB",
+     "publisher": "IEEE",
+     "field": "Medical Data, Bioinformatics, ML, DL",
+     "issn": "1545-5963",
+     "wos": "SCIE",
+     "scopus": "–",
+     "jcr": "Q1",
+     "hybrid": "Yes",
+     "fit": 4
+    },
+    {
+     "name": "IEEE Transactions on Biomedical Engineering",
+     "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IEEE+Transactions+on+Biomedical+Engineering",
+     "abbr": "TBME",
+     "publisher": "IEEE",
+     "field": "Biomedical AI, Medical Signals, DL",
+     "issn": "0018-9294",
+     "wos": "SCIE",
+     "scopus": "–",
+     "jcr": "Q2",
+     "hybrid": "Yes",
+     "fit": 4
+    }
+   ]
+  },
+  {
+   "title": "4. Data Science, Knowledge Discovery and Information Systems",
+   "use": "Data mining, applied ML, big data, XAI",
+   "notes": [
+    "Information Sciences (Group 1) also accepts data science, ML and XAI papers."
+   ],
+   "rows": [
+    {
+     "name": "Knowledge and Information Systems",
+     "url": "https://link.springer.com/journal/10115",
+     "abbr": "KAIS",
+     "publisher": "Springer",
+     "field": "Data Mining, ML, Optimization, Knowledge Discovery, Information Systems",
+     "issn": "0219-1377",
+     "wos": "SCIE",
+     "scopus": "Yes",
+     "jcr": "Q1/Q2*",
+     "hybrid": "Yes",
+     "fit": 4
+    },
+    {
+     "name": "IEEE Transactions on Knowledge and Data Engineering",
+     "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IEEE+Transactions+on+Knowledge+and+Data+Engineering",
+     "abbr": "TKDE",
+     "publisher": "IEEE",
+     "field": "Data Mining, ML, Data Science, Knowledge Discovery",
+     "issn": "1041-4347",
+     "wos": "SCIE",
+     "scopus": "–",
+     "jcr": "Q1",
+     "hybrid": "Yes",
+     "fit": 5
+    },
+    {
+     "name": "IEEE Transactions on Big Data",
+     "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IEEE+Transactions+on+Big+Data",
+     "abbr": "TBD",
+     "publisher": "IEEE",
+     "field": "Big Data, AI, ML, Data Analytics",
+     "issn": "2332-7790",
+     "wos": "SCIE",
+     "scopus": "–",
+     "jcr": "Q1",
+     "hybrid": "Yes",
+     "fit": 5
+    },
+    {
+     "name": "IEEE Transactions on Computational Social Systems",
+     "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IEEE+Transactions+on+Computational+Social+Systems",
+     "abbr": "TCSS",
+     "publisher": "IEEE",
+     "field": "Social Computing, ML, Data Analytics",
+     "issn": "2329-924X",
+     "wos": "SCIE",
+     "scopus": "–",
+     "jcr": "Q2",
+     "hybrid": "Yes",
+     "fit": 3
+    }
+   ]
+  },
+  {
+   "title": "5. Computing Systems, Cloud and Software Engineering",
+   "use": "Edge/cloud AI, distributed systems, software",
+   "notes": [
+    "Verify the current hybrid status and yearly JCR of TSE and TSC before shortlisting."
+   ],
+   "rows": [
+    {
+     "name": "IEEE Transactions on Emerging Topics in Computing",
+     "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IEEE+Transactions+on+Emerging+Topics+in+Computing",
+     "abbr": "TETC",
+     "publisher": "IEEE",
+     "field": "Emerging Computing, AI, Cloud, Intelligent Systems",
+     "issn": "2168-6750",
+     "wos": "SCIE",
+     "scopus": "–",
+     "jcr": "Q1",
+     "hybrid": "Yes",
+     "fit": 5
+    },
+    {
+     "name": "IEEE Transactions on Cloud Computing",
+     "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IEEE+Transactions+on+Cloud+Computing",
+     "abbr": "TCC",
+     "publisher": "IEEE",
+     "field": "Cloud Computing, Distributed AI, Data Processing",
+     "issn": "2168-7161",
+     "wos": "SCIE",
+     "scopus": "–",
+     "jcr": "Q1",
+     "hybrid": "Yes",
+     "fit": 4
+    },
+    {
+     "name": "IEEE Transactions on Parallel and Distributed Systems",
+     "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IEEE+Transactions+on+Parallel+and+Distributed+Systems",
+     "abbr": "TPDS",
+     "publisher": "IEEE",
+     "field": "Parallel Computing, Distributed Systems, Optimization",
+     "issn": "1045-9219",
+     "wos": "SCIE",
+     "scopus": "–",
+     "jcr": "Q1",
+     "hybrid": "Yes",
+     "fit": 4
+    },
+    {
+     "name": "IEEE Transactions on Computers",
+     "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IEEE+Transactions+on+Computers",
+     "abbr": "TC",
+     "publisher": "IEEE",
+     "field": "Computer Science, Computing, Algorithms",
+     "issn": "0018-9340",
+     "wos": "SCIE",
+     "scopus": "–",
+     "jcr": "Q2",
+     "hybrid": "Yes",
+     "fit": 4
+    },
+    {
+     "name": "IEEE Transactions on Software Engineering",
+     "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IEEE+Transactions+on+Software+Engineering",
+     "abbr": "TSE",
+     "publisher": "IEEE",
+     "field": "Software Engineering, Software Quality, Testing",
+     "issn": "0098-5589",
+     "wos": "SCIE",
+     "scopus": "–",
+     "jcr": "To verify",
+     "hybrid": "Yes*",
+     "fit": 4
+    },
+    {
+     "name": "IEEE Transactions on Services Computing",
+     "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IEEE+Transactions+on+Services+Computing",
+     "abbr": "TSC",
+     "publisher": "IEEE",
+     "field": "Service Computing, Cloud, Enterprise Systems",
+     "issn": "1939-1374",
+     "wos": "SCIE",
+     "scopus": "–",
+     "jcr": "To verify",
+     "hybrid": "Yes*",
+     "fit": 4
+    },
+    {
+     "name": "IEEE Transactions on Mobile Computing",
+     "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IEEE+Transactions+on+Mobile+Computing",
+     "abbr": "TMC",
+     "publisher": "IEEE",
+     "field": "Mobile Computing, Edge AI, Distributed Systems",
+     "issn": "1536-1233",
+     "wos": "SCIE",
+     "scopus": "–",
+     "jcr": "Q1",
+     "hybrid": "Yes",
+     "fit": 3
+    }
+   ]
+  },
+  {
+   "title": "6. Cybersecurity, Network Security and Information Forensics",
+   "use": "IDS, insider threat, XAI for security",
+   "notes": [],
+   "rows": [
+    {
+     "name": "IEEE Transactions on Dependable and Secure Computing",
+     "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IEEE+Transactions+on+Dependable+and+Secure+Computing",
+     "abbr": "TDSC",
+     "publisher": "IEEE",
+     "field": "Cybersecurity, IDS, Secure Computing",
+     "issn": "1545-5971",
+     "wos": "SCIE",
+     "scopus": "–",
+     "jcr": "Q1",
+     "hybrid": "Yes",
+     "fit": 5
+    },
+    {
+     "name": "IEEE Transactions on Information Forensics and Security",
+     "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IEEE+Transactions+on+Information+Forensics+and+Security",
+     "abbr": "TIFS",
+     "publisher": "IEEE",
+     "field": "Cybersecurity, Intrusion Detection, Digital Forensics",
+     "issn": "1556-6013",
+     "wos": "SCIE",
+     "scopus": "–",
+     "jcr": "Q1",
+     "hybrid": "Yes",
+     "fit": 5
+    },
+    {
+     "name": "IEEE Transactions on Network and Service Management",
+     "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IEEE+Transactions+on+Network+and+Service+Management",
+     "abbr": "TNSM",
+     "publisher": "IEEE",
+     "field": "Network Security, Network Analytics, AI",
+     "issn": "1932-4537",
+     "wos": "SCIE",
+     "scopus": "–",
+     "jcr": "Q1",
+     "hybrid": "Yes",
+     "fit": 4
+    },
+    {
+     "name": "IEEE Transactions on Network Science and Engineering",
+     "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IEEE+Transactions+on+Network+Science+and+Engineering",
+     "abbr": "TNSE",
+     "publisher": "IEEE",
+     "field": "Network Science, Graph ML, Complex Networks",
+     "issn": "2327-4697",
+     "wos": "SCIE",
+     "scopus": "–",
+     "jcr": "Q1",
+     "hybrid": "Yes",
+     "fit": 4
+    }
+   ]
+  },
+  {
+   "title": "7. Signal, Speech and Language Processing",
+   "use": "Signals, speech, NLP",
+   "notes": [],
+   "rows": [
+    {
+     "name": "IEEE Transactions on Signal Processing",
+     "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IEEE+Transactions+on+Signal+Processing",
+     "abbr": "TSP",
+     "publisher": "IEEE",
+     "field": "Signal Processing, ML, DL, Optimization",
+     "issn": "1053-587X",
+     "wos": "SCIE",
+     "scopus": "–",
+     "jcr": "To verify",
+     "hybrid": "Yes*",
+     "fit": 4
+    },
+    {
+     "name": "IEEE Transactions on Audio, Speech, and Language Processing",
+     "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IEEE+Transactions+on+Audio+Speech+and+Language+Processing",
+     "abbr": "TASLP",
+     "publisher": "IEEE",
+     "field": "Speech AI, NLP, Deep Learning",
+     "issn": "1558-7916",
+     "wos": "SCIE",
+     "scopus": "–",
+     "jcr": "Q1",
+     "hybrid": "Yes",
+     "fit": 4
+    },
+    {
+     "name": "IEEE Transactions on Signal and Information Processing over Networks",
+     "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IEEE+Transactions+on+Signal+and+Information+Processing+over+Networks",
+     "abbr": "TSIPN",
+     "publisher": "IEEE",
+     "field": "Network Signal Processing, Distributed ML",
+     "issn": "2373-776X",
+     "wos": "To verify",
+     "scopus": "–",
+     "jcr": "To verify",
+     "hybrid": "To verify",
+     "fit": 3
+    }
+   ]
+  },
+  {
+   "title": "8. Industrial AI, Automation, Reliability and Transportation",
+   "use": "Industrial AI, control, fault detection, transportation (only when the scope matches)",
+   "notes": [
+    "These IEEE Transactions are SCIE and hybrid, but choose them only when the study truly matches the scope."
+   ],
+   "rows": [
+    {
+     "name": "Computers in Industry",
+     "url": "https://www.sciencedirect.com/journal/computers-in-industry",
+     "abbr": "COMIND",
+     "publisher": "Elsevier",
+     "field": "Industrial AI, Data Science, Intelligent Systems",
+     "issn": "0166-3615",
+     "wos": "SCIE",
+     "scopus": "Yes",
+     "jcr": "Q1",
+     "hybrid": "Yes",
+     "fit": 5
+    },
+    {
+     "name": "ISA Transactions",
+     "url": "https://www.sciencedirect.com/journal/isa-transactions",
+     "abbr": "ISATRA",
+     "publisher": "Elsevier",
+     "field": "AI, Control Systems, Optimization, Fault Detection",
+     "issn": "0019-0578",
+     "wos": "SCIE",
+     "scopus": "Yes",
+     "jcr": "Q1",
+     "hybrid": "Yes",
+     "fit": 4
+    },
+    {
+     "name": "IEEE Transactions on Automation Science and Engineering",
+     "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IEEE+Transactions+on+Automation+Science+and+Engineering",
+     "abbr": "TASE",
+     "publisher": "IEEE",
+     "field": "Intelligent Automation, Optimization",
+     "issn": "–",
+     "wos": "SCIE",
+     "scopus": "–",
+     "jcr": "Q1",
+     "hybrid": "–",
+     "fit": 4
+    },
+    {
+     "name": "IEEE Transactions on Industrial Informatics",
+     "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IEEE+Transactions+on+Industrial+Informatics",
+     "abbr": "TII",
+     "publisher": "IEEE",
+     "field": "Industrial AI, IIoT, ML",
+     "issn": "–",
+     "wos": "SCIE",
+     "scopus": "–",
+     "jcr": "Q1",
+     "hybrid": "–",
+     "fit": 4
+    },
+    {
+     "name": "IEEE Transactions on Reliability",
+     "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IEEE+Transactions+on+Reliability",
+     "abbr": "TR",
+     "publisher": "IEEE",
+     "field": "Reliability Engineering, Optimization, Risk Analysis",
+     "issn": "–",
+     "wos": "SCIE",
+     "scopus": "–",
+     "jcr": "Q1",
+     "hybrid": "–",
+     "fit": 4
+    },
+    {
+     "name": "IEEE Transactions on Intelligent Transportation Systems",
+     "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IEEE+Transactions+on+Intelligent+Transportation+Systems",
+     "abbr": "TITS",
+     "publisher": "IEEE",
+     "field": "Transportation AI, ML, Computer Vision",
+     "issn": "–",
+     "wos": "SCIE",
+     "scopus": "–",
+     "jcr": "Q1",
+     "hybrid": "–",
+     "fit": 3
+    },
+    {
+     "name": "IEEE Transactions on Intelligent Vehicles",
+     "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IEEE+Transactions+on+Intelligent+Vehicles",
+     "abbr": "TIV",
+     "publisher": "IEEE",
+     "field": "Autonomous Vehicles, AI, Vision",
+     "issn": "–",
+     "wos": "SCIE",
+     "scopus": "–",
+     "jcr": "Q1",
+     "hybrid": "–",
+     "fit": 3
+    },
+    {
+     "name": "IEEE Transactions on Human-Machine Systems",
+     "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IEEE+Transactions+on+Human-Machine+Systems",
+     "abbr": "THMS",
+     "publisher": "IEEE",
+     "field": "Human-AI Interaction, Intelligent Systems",
+     "issn": "–",
+     "wos": "SCIE",
+     "scopus": "–",
+     "jcr": "Q2",
+     "hybrid": "–",
+     "fit": 3
+    }
+   ]
+  }
+ ],
+ "watch": {
+  "title": "9. New IEEE Journals, ESCI or No JCR Yet (watch list)",
+  "note": "New titles differ from journals already in SCIE. IEEE hybrid does not imply SCIE.",
+  "rows": [
+   {
+    "name": "IEEE Transactions on Machine Learning in Communications and Networking",
+    "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IEEE+Transactions+on+Machine+Learning+in+Communications+and+Networking",
+    "field": "ML, Network AI",
+    "wos": "None",
+    "scopus": "To verify",
+    "model": "Fully OA"
+   },
+   {
+    "name": "IEEE Transactions on Privacy",
+    "url": "https://www.computer.org/csdl/journal/tp",
+    "field": "Privacy, Cybersecurity",
+    "wos": "None",
+    "scopus": "To verify",
+    "model": "Fully OA"
+   },
+   {
+    "name": "IEEE Transactions on Robot Learning",
+    "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IEEE+Transactions+on+Robot+Learning",
+    "field": "Robotics, Reinforcement Learning",
+    "wos": "None",
+    "scopus": "To verify",
+    "model": "Hybrid"
+   },
+   {
+    "name": "IEEE Transactions on AgriFood Electronics",
+    "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IEEE+Transactions+on+AgriFood+Electronics",
+    "field": "AI, Agriculture, Smart Farming",
+    "wos": "None",
+    "scopus": "To verify",
+    "model": "Hybrid"
+   },
+   {
+    "name": "IEEE Transactions on Circuits and Systems for Artificial Intelligence",
+    "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IEEE+Transactions+on+Circuits+and+Systems+for+Artificial+Intelligence",
+    "field": "AI Hardware, AI Computing",
+    "wos": "None",
+    "scopus": "To verify",
+    "model": "Hybrid"
+   }
+  ]
+ }
+}

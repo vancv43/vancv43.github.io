@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import { MapPin, PencilLine, Copy, ChevronDown } from 'lucide-react';
 import publications from './data/publications.json';
+import targetJournals from './data/targetJournals2027.json';
 
 const siteData = {
   brand: {
@@ -215,6 +216,106 @@ function Banner({ src }) {
             '<div class="banner-fallback">Banner image area<br/>Please check image file path</div>';
         }}
       />
+    </div>
+  );
+}
+
+const TJ_BASE = `${import.meta.env.BASE_URL}target-journals-2027/`;
+const PUB_COLOR = { Elsevier: '#FBE4D5', Springer: '#E2EFDA', IEEE: '#DEEAF6' };
+const jcrClass = (j) => (j.startsWith('Q1') && !j.includes('/') ? 'tj-q tj-q1' : j.startsWith('Q') ? 'tj-q tj-q2' : 'tj-q tj-qx');
+const Stars = ({ n }) => (
+  <span className="tj-stars" aria-label={`${n} of 5`}>
+    {'★'.repeat(n)}<span className="tj-stars-off">{'★'.repeat(5 - n)}</span>
+  </span>
+);
+
+function TargetJournals() {
+  const { groups, watch, legend } = targetJournals;
+  const total = groups.reduce((a, g) => a + g.rows.length, 0) + watch.rows.length;
+  let n = 0;
+  return (
+    <div className="tj">
+      <div className="tj-head">
+        <a href={`${TJ_BASE}Target_Journals_2027_Poster_A1.pdf`} target="_blank" rel="noopener noreferrer" className="tj-poster">
+          <img src={`${TJ_BASE}poster-preview.png`} alt="Target Journals 2027 poster" loading="lazy" />
+        </a>
+        <div className="tj-intro">
+          <p>
+            {total} target journals grouped into {groups.length + 1} research fields. Within each field, journals are
+            ordered by publisher (Elsevier, Springer, IEEE) and by decreasing fit.
+          </p>
+          <div className="tj-dl">
+            <a className="pub-btn" href={`${TJ_BASE}Target_Journals_2027_Poster_A1.pdf`} target="_blank" rel="noopener noreferrer">Poster (PDF, A1)</a>
+            <a className="pub-btn" href={`${TJ_BASE}Target_Journals_2027_EN.docx`}>Table (Word)</a>
+          </div>
+          <ul className="tj-legend">{legend.map((l) => <li key={l}>{l}</li>)}</ul>
+        </div>
+      </div>
+      {groups.map((g) => {
+        let cur = null;
+        return (
+          <div key={g.title} className="tj-group">
+            <h3 className="tj-title">{g.title}</h3>
+            <p className="tj-use">Best for: {g.use}</p>
+            <div className="tj-scroll">
+              <table className="tj-table">
+                <thead><tr><th>#</th><th>Journal</th><th>Abbr.</th><th>Research field</th><th>ISSN</th><th>WoS</th><th>Scopus</th><th>JCR</th><th>Hybrid</th><th>Fit</th></tr></thead>
+                <tbody>
+                  {g.rows.flatMap((r) => {
+                    const out = [];
+                    if (r.publisher !== cur) {
+                      cur = r.publisher;
+                      out.push(<tr key={g.title + cur} className="tj-pub" style={{ background: PUB_COLOR[cur] }}><td colSpan={10}>{cur}</td></tr>);
+                    }
+                    n += 1;
+                    out.push(
+                      <tr key={r.name}>
+                        <td className="tj-c">{n}</td>
+                        <td><a href={r.url} target="_blank" rel="noopener noreferrer">{r.name}</a></td>
+                        <td className="tj-c tj-b">{r.abbr}</td>
+                        <td className="tj-field">{r.field}</td>
+                        <td className="tj-c tj-nw">{r.issn}</td>
+                        <td className="tj-c">{r.wos}</td>
+                        <td className="tj-c">{r.scopus}</td>
+                        <td className="tj-c"><span className={jcrClass(r.jcr)}>{r.jcr}</span></td>
+                        <td className="tj-c">{r.hybrid}</td>
+                        <td className="tj-c tj-nw"><Stars n={r.fit} /></td>
+                      </tr>,
+                    );
+                    return out;
+                  })}
+                </tbody>
+              </table>
+            </div>
+            {g.notes.length > 0 && <ul className="tj-notes">{g.notes.map((x) => <li key={x}>{x}</li>)}</ul>}
+          </div>
+        );
+      })}
+      <div className="tj-group">
+        <h3 className="tj-title">{watch.title}</h3>
+        <p className="tj-use">{watch.note}</p>
+        <div className="tj-scroll">
+          <table className="tj-table">
+            <thead><tr><th>#</th><th>Journal</th><th>Research field</th><th>WoS (IEEE 01/2026)</th><th>Scopus</th><th>Model</th></tr></thead>
+            <tbody>
+              <tr className="tj-pub" style={{ background: PUB_COLOR.IEEE }}><td colSpan={6}>IEEE</td></tr>
+              {watch.rows.map((r) => {
+                n += 1;
+                return (
+                  <tr key={r.name}>
+                    <td className="tj-c">{n}</td>
+                    <td><a href={r.url} target="_blank" rel="noopener noreferrer">{r.name}</a></td>
+                    <td className="tj-field">{r.field}</td>
+                    <td className="tj-c">{r.wos}</td>
+                    <td className="tj-c">{r.scopus}</td>
+                    <td className="tj-c">{r.model}</td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
+      </div>
     </div>
   );
 }
@@ -575,11 +676,11 @@ export default function App() {
             <div className="content-box">
               <SectionTitle
                 title="Publications"
-                right={<YearFilter value={pubYear} onChange={setPubYear} years={publicationYears} />}
+                right={pubType === 'Target Journal 2027' ? null : <YearFilter value={pubYear} onChange={setPubYear} years={publicationYears} />}
               />
 
               <div className="tab-row">
-                {['All', 'Conference', 'Journal'].map((item) => (
+                {['All', 'Conference', 'Journal', 'Target Journal 2027'].map((item) => (
                   <button
                     key={item}
                     onClick={() => setPubType(item)}
@@ -590,6 +691,10 @@ export default function App() {
                 ))}
               </div>
 
+              {pubType === 'Target Journal 2027' ? (
+                <TargetJournals />
+              ) : (
+                <>
               <PubStats pubs={siteData.publications} type={pubType} />
 
               {[...new Set(filteredPublications.map((p) => p.year))]
@@ -624,6 +729,8 @@ export default function App() {
                 Indexing labels refer to the publication venue or proceedings series (Scopus; ISI = Web of Science).
                 Recently published papers may take several weeks to appear in the databases.
               </p>
+                </>
+              )}
             </div>
           </section>
         )}
