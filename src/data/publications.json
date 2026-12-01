@@ -631,7 +631,7 @@
     "link": "https://doi.org/10.1007/978-3-032-23396-7_18"
   },
   {
-    "id": "J07",
+    "id": "J08",
     "year": 2026,
     "type": "Journal",
     "authors": "Chau Van Van; Phayung Meesad; Minh Tuan Nguyen",
@@ -660,6 +660,35 @@
     "link": "https://doi.org/10.47852/bonviewjdsis620211565",
     "rank": "Q1",
     "rankNote": "SCImago SJR 2025 = 1.035; Q1"
+  },
+  {
+    "id": "J07",
+    "year": 2026,
+    "type": "Journal",
+    "authors": "Chau Van Van; Nguyen Minh Tuan; Phayung Meesad",
+    "authorLinks": [
+      {
+        "name": "Chau Van Van",
+        "url": "https://orcid.org/0009-0008-0325-6809"
+      },
+      {
+        "name": "Nguyen Minh Tuan",
+        "url": "https://scholar.google.com/scholar?q=author%3A%22Nguyen%20Minh%20Tuan%22"
+      },
+      {
+        "name": "Phayung Meesad",
+        "url": "https://scholar.google.com/scholar?q=author%3A%22Phayung%20Meesad%22"
+      }
+    ],
+    "title": "Heterogeneous Multi-Backbone Ensemble with Harris Hawks Optimization of an Automated Knee Osteoarthritis Severity Grading System: A Dual-Dataset Study on Radiographic and Clinical Data",
+    "venue": "Artificial Intelligence and Applications, 2026.",
+    "index": null,
+    "publisher": "Bon View",
+    "doi": "10.47852/bonviewaia620211263",
+    "landing": "https://ojs.bonviewpress.com/index.php/AIA/article/view/11263",
+    "pdf": "https://ojs.bonviewpress.com/index.php/AIA/article/view/11263",
+    "bibtex": "@article{Van_2026, title={Heterogeneous Multi-Backbone Ensemble with Harris Hawks Optimization of an Automated Knee Osteoarthritis Severity Grading System: A Dual-Dataset Study on Radiographic and Clinical Data}, ISSN={2811-0854}, url={http://dx.doi.org/10.47852/bonviewaia620211263}, DOI={10.47852/bonviewaia620211263}, journal={Artificial Intelligence and Applications}, publisher={Bon View Publishing Pte}, author={Van, Chau Van and Tuan, Nguyen Minh and Meesad, Phayung}, year={2026}, month=Dec }",
+    "link": "https://doi.org/10.47852/bonviewaia620211263"
   },
   {
     "id": "J06",
