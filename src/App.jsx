@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import { MapPin, PencilLine, Copy, ChevronDown } from 'lucide-react';
 import publications from './data/publications.json';
+import codeLinks from './data/codeLinks.json';
 import targetJournals from './data/targetJournals2027.json';
 
 const siteData = {
@@ -425,6 +426,11 @@ function PubLinks({ item }) {
             <path fill="currentColor" d="M6 2h8l6 6v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm7 1.5V9h5.5L13 3.5zM7.5 13v5h1.2v-1.6h.8a1.7 1.7 0 0 0 0-3.4h-2zm1.2 1h.8a.7.7 0 0 1 0 1.4h-.8V14zm3.3-1v5h1.6a2.5 2.5 0 0 0 0-5H12zm1.2 1h.4a1.5 1.5 0 0 1 0 3h-.4v-3zm3.3-1v5h1.2v-2h1.8v-1h-1.8v-1h2v-1h-3.2z"/>
           </svg>
           PDF
+        </a>
+      )}
+      {item.doi && codeLinks[item.doi.toLowerCase()] && (
+        <a className="pub-btn code" href={codeLinks[item.doi.toLowerCase()]} target="_blank" rel="noopener noreferrer" title="Source code on GitHub">
+          Code
         </a>
       )}
       {item.doi && (
