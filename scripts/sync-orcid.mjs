@@ -170,6 +170,7 @@ async function buildEntry(w, keep) {
   let pdf = w.url || null;
   let bibtex = null;
   let authorLinks;
+  let date = null;
 
   if (w.doi) {
     publisher = PUBLISHERS[w.doi.split('/')[0]] || null;
@@ -180,6 +181,8 @@ async function buildEntry(w, keep) {
       const ct = (m['container-title'] || []).map(decode);
       if (ct.length) venue = ct.length >= 2 ? `${ct[1]}, ${ct[0]}` : ct[0];
       year = (m.issued && m.issued['date-parts'] && m.issued['date-parts'][0][0]) || year;
+      const dp = m.issued && m.issued['date-parts'] && m.issued['date-parts'][0];
+      if (dp && dp[0]) date = `${dp[0]}-${String(dp[1] || 1).padStart(2, '0')}-${String(dp[2] || 1).padStart(2, '0')}`;
       if (m.volume) extra.push(`vol. ${m.volume}`);
       if (m.issue) extra.push(`no. ${m.issue}`);
       if (m.page) extra.push(`${m.page.includes('-') ? 'pp.' : 'p.'} ${m.page}`);
@@ -230,6 +233,7 @@ async function buildEntry(w, keep) {
     bibtex,
     link: w.doi ? `https://doi.org/${w.doi}` : landing || ORCID_URL,
   };
+  if (type === 'Journal' && date) entry.date = date; // journals: newest in a year gets the highest id
   if (keep && keep.rank) {
     entry.rank = keep.rank;
     entry.rankNote = keep.rankNote;
@@ -238,7 +242,9 @@ async function buildEntry(w, keep) {
 }
 
 function assignIds(list) {
-  list.sort((a, b) => b.year - a.year || a.type.localeCompare(b.type) || a.title.localeCompare(b.title));
+  // Journals: newest publication date gets the highest id (only compared when both have a date).
+  const byDate = (a, b) => (a.type === 'Journal' && a.date && b.date ? b.date.localeCompare(a.date) : 0);
+  list.sort((a, b) => b.year - a.year || a.type.localeCompare(b.type) || byDate(a, b) || a.title.localeCompare(b.title));
   const n = { Journal: 0, Conference: 0 };
   for (const p of list) n[p.type] += 1;
   for (const p of list) {
