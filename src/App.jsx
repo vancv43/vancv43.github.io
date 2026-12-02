@@ -408,7 +408,11 @@ function PubLinks({ item }) {
         <span className={`pub-badge pub-${item.publisher.toLowerCase()}`}>{item.publisher}</span>
       )}
       {item.index && (
-        <span className={item.index.startsWith('Scopus') ? 'index-badge' : 'index-badge muted'}>{item.index}</span>
+        item.indexUrl ? (
+          <a className="index-badge" href={item.indexUrl} target="_blank" rel="noopener noreferrer" title="Journal page on Scopus">{item.index}</a>
+        ) : (
+          <span className={item.index.startsWith('Scopus') ? 'index-badge' : 'index-badge muted'}>{item.index}</span>
+        )
       )}
       {item.rank && (
         <span className={`rank-badge rank-${item.rank.toLowerCase()}`} title={item.rankNote} aria-label={`SJR ${item.rank}`}>
