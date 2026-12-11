@@ -276,6 +276,10 @@ async function main() {
     if (ex) updated += 1;
     else added += 1;
   }
+  // Entries added by hand (manual: true) are not on ORCID yet: keep them until ORCID lists the same title.
+  for (const p of current) {
+    if (p.manual && !next.some((q) => normTitle(q.title) === normTitle(p.title))) next.push({ ...p });
+  }
   const removed = current.filter((p) => !next.some((q) => normTitle(q.title) === normTitle(p.title)));
   for (const p of removed) console.log(`remove: ${p.title}`);
 
