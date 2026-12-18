@@ -631,6 +631,36 @@
     "link": "https://doi.org/10.1007/978-3-032-23396-7_18"
   },
   {
+    "id": "J09",
+    "year": 2026,
+    "type": "Journal",
+    "authors": "Chau Van Van; Nguyen Minh Tuan; Phayung Meesad",
+    "authorLinks": [
+      {
+        "name": "Chau Van Van",
+        "url": "https://orcid.org/0009-0008-0325-6809"
+      },
+      {
+        "name": "Nguyen Minh Tuan",
+        "url": "https://scholar.google.com/scholar?q=author%3A%22Nguyen%20Minh%20Tuan%22"
+      },
+      {
+        "name": "Phayung Meesad",
+        "url": "https://scholar.google.com/scholar?q=author%3A%22Phayung%20Meesad%22"
+      }
+    ],
+    "title": "Explainable Deep Learning for Insider Threat Detection: A Metaheuristic Swarm Intelligence Approach Using Harris Hawks Optimization",
+    "venue": "Artificial Intelligence and Applications, 2026.",
+    "index": null,
+    "publisher": "Bon View",
+    "doi": "10.47852/bonviewaia620211369",
+    "landing": "https://ojs.bonviewpress.com/index.php/AIA/article/view/11369",
+    "pdf": "https://ojs.bonviewpress.com/index.php/AIA/article/view/11369",
+    "bibtex": "@article{Van_2026, title={Explainable Deep Learning for Insider Threat Detection: A Metaheuristic Swarm Intelligence Approach Using Harris Hawks Optimization}, ISSN={2811-0854}, url={http://dx.doi.org/10.47852/bonviewaia620211369}, DOI={10.47852/bonviewaia620211369}, journal={Artificial Intelligence and Applications}, publisher={Bon View Publishing Pte}, author={Van, Chau Van and Tuan, Nguyen Minh and Meesad, Phayung}, year={2026}, month=Dec }",
+    "link": "https://doi.org/10.47852/bonviewaia620211369",
+    "date": "2026-12-17"
+  },
+  {
     "id": "J08",
     "year": 2026,
     "type": "Journal",
