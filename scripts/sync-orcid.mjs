@@ -31,6 +31,13 @@ const PUBLISHERS = {
   '10.1371': 'PLOS',
 };
 
+// Works attached to the ORCID record by Web of Science that are not by this author.
+const EXCLUDED_TITLES = [
+  'Evaluating effectiveness and comparative costs of hepatitis C virus self-testing service delivery models in Vietnam: A cross-sectional study',
+  'Outcomes of heart valve surgery during pregnancy: A single institute experiences',
+  'Rapid prototyping and clinical testing of a reusable face shield for health care workers responding to the COVID-19 pandemic',
+];
+
 const decode = (s) =>
   (s || '')
     .replace(/&amp;/g, '&')
@@ -105,6 +112,10 @@ function dedupe(works) {
   for (const w of works) {
     if (!KEEP_TYPES.has(w.type) || !w.title) {
       console.log(`skip (${w.type}): ${w.title}`);
+      continue;
+    }
+    if (EXCLUDED_TITLES.some((t) => normTitle(t) === normTitle(w.title))) {
+      console.log(`skip (not this author): ${w.title}`);
       continue;
     }
     if (w.doi) {
