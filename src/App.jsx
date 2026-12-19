@@ -432,6 +432,11 @@ function PubLinks({ item }) {
           PDF
         </a>
       )}
+      {item.backup && (
+        <a className="pub-btn pdf" href={`${import.meta.env.BASE_URL}${item.backup}`} target="_blank" rel="noopener noreferrer" title="Open-access copy (Creative Commons license) hosted on this site, in case the publisher page is unavailable">
+          Backup PDF
+        </a>
+      )}
       {item.doi && codeLinks[item.doi.toLowerCase()] && (
         <a className="pub-btn code" href={codeLinks[item.doi.toLowerCase()]} target="_blank" rel="noopener noreferrer" title="Source code on GitHub">
           Code

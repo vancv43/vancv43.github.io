@@ -234,6 +234,7 @@ async function buildEntry(w, keep) {
     link: w.doi ? `https://doi.org/${w.doi}` : landing || ORCID_URL,
   };
   if (type === 'Journal' && date) entry.date = date; // journals: newest in a year gets the highest id
+  if (keep && keep.backup) entry.backup = keep.backup;
   if (keep && keep.rank) {
     entry.rank = keep.rank;
     entry.rankNote = keep.rankNote;

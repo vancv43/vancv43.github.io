@@ -661,7 +661,8 @@
     "date": "2026-12-17",
     "rank": "Q1",
     "rankNote": "SCImago SJR 2025 = 1.416; Artificial Intelligence Q1; Computer Science Applications Q1",
-    "indexUrl": "https://www.scopus.com/sourceid/21101297680"
+    "indexUrl": "https://www.scopus.com/sourceid/21101297680",
+    "backup": "papers/2026-Explainable-Deep-Learning-for-Insider-Threat-Detection-A-Metaheuristic.pdf"
   },
   {
     "id": "J08",
@@ -694,7 +695,8 @@
     "rank": "Q1",
     "rankNote": "SCImago SJR 2025 = 1.416; Artificial Intelligence Q1; Computer Science Applications Q1",
     "indexUrl": "https://www.scopus.com/sourceid/21101297680",
-    "date": "2026-12-01"
+    "date": "2026-12-01",
+    "backup": "papers/2026-Heterogeneous-Multi-Backbone-Ensemble-with-Harris-Hawks-Optimization-o.pdf"
   },
   {
     "id": "J07",
@@ -726,7 +728,8 @@
     "link": "https://doi.org/10.47852/bonviewjdsis620211565",
     "rank": "Q1",
     "rankNote": "SCImago SJR 2025 = 1.035; Q1",
-    "date": "2026-11-10"
+    "date": "2026-11-10",
+    "backup": "papers/2026-Harris-Hawks-OptimizationOptimized-Explainable-Quality-Index-for-Tomat.pdf"
   },
   {
     "id": "J06",
@@ -806,7 +809,8 @@
     "rank": "Q4",
     "rankNote": "SCImago SJR 2025 = 0.173; Artificial Intelligence, Control and Optimization, Control and Systems Engineering, Mathematics (misc.) Q4",
     "link": "https://doi.org/10.37394/23203.2026.21.10",
-    "date": "2026-05-22"
+    "date": "2026-05-22",
+    "backup": "papers/2026-On-Deploying-Bilinear-Neural-Network-Method-to-Various-Solutions-of-3.pdf"
   },
   {
     "id": "J04",
@@ -862,7 +866,8 @@
     "rank": "Q2",
     "rankNote": "SCImago SJR 2025 = 0.555; Applied Mathematics Q2; Control and Optimization Q2",
     "link": "https://doi.org/10.36922/ijocta026020008",
-    "date": "2026-04-10"
+    "date": "2026-04-10",
+    "backup": "papers/2026-Optimizing-predictive-accuracy-in-general-medical-exams-using-hybrid-m.pdf"
   },
   {
     "id": "C09",
@@ -891,7 +896,8 @@
     "landing": "https://dl.acm.org/doi/10.1145/3785520.3785528",
     "pdf": "https://dl.acm.org/doi/pdf/10.1145/3785520.3785528",
     "bibtex": "@inproceedings{Tuan_2025, series={CCIOT 2025}, title={A Practical Evaluation of Paging Algorithm Smoothness: Trade-offs Between Competitiveness and Stability}, url={http://dx.doi.org/10.1145/3785520.3785528}, DOI={10.1145/3785520.3785528}, booktitle={Proceedings of the 2025 10th International Conference on Cloud Computing and Internet of Things}, publisher={ACM}, author={Tuan, Nguyen Minh and Van, Chau Van and Son, Nguyen Hong}, year={2025}, month=Nov, pages={53–60}, collection={CCIOT 2025} }",
-    "link": "https://doi.org/10.1145/3785520.3785528"
+    "link": "https://doi.org/10.1145/3785520.3785528",
+    "backup": "papers/2025-A-Practical-Evaluation-of-Paging-Algorithm-Smoothness-Trade-offs-Betwe.pdf"
   },
   {
     "id": "C08",
@@ -1090,7 +1096,8 @@
     "landing": "https://dl.acm.org/doi/10.1145/3785520.3785530",
     "pdf": "https://dl.acm.org/doi/pdf/10.1145/3785520.3785530",
     "bibtex": "@inproceedings{Van_2025, series={CCIOT 2025}, title={Optimizing Detection Tasks with PySwarms: Applications of Paging Algorithms}, url={http://dx.doi.org/10.1145/3785520.3785530}, DOI={10.1145/3785520.3785530}, booktitle={Proceedings of the 2025 10th International Conference on Cloud Computing and Internet of Things}, publisher={ACM}, author={Van, Chau Van and Tuan, Nguyen Minh}, year={2025}, month=Nov, pages={70–74}, collection={CCIOT 2025} }",
-    "link": "https://doi.org/10.1145/3785520.3785530"
+    "link": "https://doi.org/10.1145/3785520.3785530",
+    "backup": "papers/2025-Optimizing-Detection-Tasks-with-PySwarms-Applications-of-Paging-Algori.pdf"
   },
   {
     "id": "J03",
